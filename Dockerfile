@@ -1,4 +1,4 @@
-____ node:18.16.0-alpine3.17
+____ node:22-alpine
 ____  mkdir -p /opt/app
 _____ /opt/app
 ____ src/package.json src/package-lock.json .
